@@ -1,0 +1,22 @@
+{
+  "base": {
+    "logo": "",
+    "project": "some project",
+    "environment": "qa.guru",
+    "comment": "any comment here, @iterkin",
+    "reportLink": "https://jenkins.autotests.cloud",
+    "language": "ru",
+    "allureFolder": "build/allure-report/",
+    "enableChart": true
+  },
+  "telegram": {
+    "token": "token",
+    "chat": "chatid",
+    "replyTo": ""
+  },
+  "slack": {
+    "token": "#token",
+    "chat": "#qa_guru_17",
+    "replyTo": ""
+  }
+}
