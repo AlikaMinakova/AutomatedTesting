@@ -34,12 +34,4 @@ dependencies {
 
 test {
     useJUnitPlatform()
-    finalizedBy("allureReport", "copyAllureReport")
-}
-
-// копирование allure-отчета в дополнительную директорию
-tasks.register("copyAllureReport", Copy) {
-    dependsOn("allureReport")
-    from("$buildDir/reports/allure-report/allureReport")
-    into("$buildDir/allure-report")
 }
